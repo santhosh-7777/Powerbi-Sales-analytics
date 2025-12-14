@@ -14,7 +14,9 @@ Developed a one-page interactive Power BI dashboard using two CSV datasets to an
 - CSV  
 
 ## 📊 Dashboard Preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](## 📊 Dashboard Preview
+![Dashboard](Screenshots/Dashboard.png)
+)
 
 ## 📈 Key Insights
 - Clothing contributes over 60% of total sales quantity.
